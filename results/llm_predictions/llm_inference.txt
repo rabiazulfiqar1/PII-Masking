@@ -1,0 +1,41 @@
+--- LLM Zero-Shot Inference Demo ---
+
+  Original : Contact John Smith at john.smith@gmail.com for details.
+  Entities : [{'entity': 'John Smith', 'type': 'PER'}, {'entity': 'john.smith@gmail.com', 'type': 'EMAIL'}]
+  Masked   : Contact [REDACTED] at [REDACTED] for details.
+  ------------------------------------------------------------
+
+  Original : Please reach out to Sarah Connor at sarah99@university.edu.
+  Entities : [{'entity': 'Sarah Connor', 'type': 'PER'}, {'entity': 'sarah99@university.edu', 'type': 'EMAIL'}]
+  Masked   : Please reach out to [REDACTED] at [REDACTED].
+  ------------------------------------------------------------
+
+  Original : The meeting is scheduled for Monday at 3pm in room 5.
+  Entities : []
+  Masked   : The meeting is scheduled for Monday at 3pm in room 5.
+  ------------------------------------------------------------
+
+  Original : Brad Wilk and Chris Cornell founded Audioslave.
+  Entities : [{'entity': 'Brad Wilk', 'type': 'PER'}, {'entity': 'Chris Cornell', 'type': 'PER'}]
+  Masked   : [REDACTED] and [REDACTED] founded Audioslave.
+  ------------------------------------------------------------
+
+  Original : Rabia Zulfiqar and Talha can be contacted at techni@nonprofit.org
+  Entities : [{'entity': 'Rabia Zulfiqar', 'type': 'PER'}, {'entity': 'Talha', 'type': 'PER'}, {'entity': 'techni@nonprofit.org', 'type': 'EMAIL'}]
+  Masked   : [REDACTED] and [REDACTED] can be contacted at [REDACTED]
+  ------------------------------------------------------------
+
+  Original : Hafsa can be reached at hafsa_z@gmail.com
+  Entities : [{'entity': 'hafsa', 'type': 'PER'}, {'entity': 'hafsa_z', 'type': 'EMAIL'}]
+  Masked   : Hafsa can be reached at [REDACTED]@gmail.com
+  ------------------------------------------------------------
+
+  Original : Talha bin Zulfiqar lives in Islamabad
+  Entities : []
+  Masked   : Talha bin Zulfiqar lives in Islamabad
+  ------------------------------------------------------------
+
+  Original : Ahmed ahmed_z92@icloud.com is a data engineer
+  Entities : [{'entity': 'ahmed', 'type': 'PER'}, {'entity': 'ahmed_z92@icloud.com', 'type': 'EMAIL'}]
+  Masked   : Ahmed [REDACTED] is a data engineer
+  ------------------------------------------------------------

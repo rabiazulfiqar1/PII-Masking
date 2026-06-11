@@ -1,0 +1,25 @@
+---DeBERTa Inference Demo ---
+
+  Original : Contact John Smith at john.smith@gmail.com for details.
+  Masked   : Contact [REDACTED] at [REDACTED] for details.
+
+  Original : Please reach out to Sarah Connor at sarah99@university.edu.
+  Masked   : Please reach out to [REDACTED] at [REDACTED]
+
+  Original : The meeting is scheduled for Monday at 3pm in room 5.
+  Masked   : The meeting is scheduled for Monday at 3pm in room 5.
+
+  Original : Brad Wilk and Chris Cornell founded Audioslave.
+  Masked   : [REDACTED] and [REDACTED] founded Audioslave.
+
+  Original : Rabia Zulfiqar and Talha can be contacted at techni@nonprofit.org
+  Masked   : [REDACTED] and [REDACTED] can be contacted at [REDACTED]
+
+  Original : Hafsa can be reached at hafsa_z@gmail.com
+  Masked   : [REDACTED]a can be reached at ha[REDACTED]
+
+  Original : Talha bin Zulfiqar lives in Islamabad
+  Masked   : [REDACTED] lives in Islamabad
+
+  Original : Ahmed ahmed_z92@icloud.com is a data engineer
+  Masked   : [REDACTED] a[REDACTED] is a data engineer

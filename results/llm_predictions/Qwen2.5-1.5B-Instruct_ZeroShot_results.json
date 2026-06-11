@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "mode": "ZeroShot",
+  "total_samples": 3650,
+  "batch_size": 8,
+  "augmented": {
+    "accuracy": 0.9607321094376615,
+    "fpr": 0.009147948299661188,
+    "overall_precision": 0.8503641580225116,
+    "overall_recall": 0.6293694870957204,
+    "overall_f1": 0.7233643105228573,
+    "overall_fnr": 0.3706305129042796,
+    "name_precision": 0.922645739910314,
+    "name_recall": 0.8080951341915775,
+    "name_f1": 0.8615796207979527,
+    "name_fnr": 0.19190486580842242,
+    "name_fpr": 0.007704523460956304,
+    "email_precision": 0.0,
+    "email_recall": 0.0,
+    "email_f1": 0.0,
+    "email_fnr": 1.0,
+    "email_fpr": 0.0025096785810749976
+  },
+  "malformed": 594
+}

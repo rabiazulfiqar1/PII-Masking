@@ -1,0 +1,38 @@
+{
+  "official": {
+    "accuracy": 0.9903,
+    "fpr": 0.0069,
+    "overall_precision": 0.9046,
+    "overall_recall": 0.9499,
+    "overall_f1": 0.9267,
+    "overall_fnr": 0.0501,
+    "name_precision": 0.9436,
+    "name_recall": 0.9736,
+    "name_f1": 0.9584,
+    "name_fnr": 0.0264,
+    "name_fpr": 0.0068,
+    "email_precision": 0.0,
+    "email_recall": 0.0,
+    "email_f1": 0.0,
+    "email_fnr": 0.0,
+    "email_fpr": 0.0
+  },
+  "augmented": {
+    "accuracy": 0.9913,
+    "fpr": 0.0061,
+    "overall_precision": 0.9228,
+    "overall_recall": 0.9605,
+    "overall_f1": 0.9413,
+    "overall_fnr": 0.0395,
+    "name_precision": 0.9488,
+    "name_recall": 0.9760,
+    "name_f1": 0.9622,
+    "name_fnr": 0.0240,
+    "name_fpr": 0.0060,
+    "email_precision": 0.9956,
+    "email_recall": 1.0,
+    "email_f1": 0.9978,
+    "email_fnr": 0.0,
+    "email_fpr": 0.0
+  }
+}
